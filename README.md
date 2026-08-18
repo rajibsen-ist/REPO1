@@ -1,2 +1,2 @@
 # REPO1
-Authod : Rajib Sen
+Author : Rajib Sen
